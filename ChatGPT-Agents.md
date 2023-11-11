@@ -7,3 +7,9 @@ Please Document Agents Here
 This agent will read the Discussions tab here for you! Just ask it what's going on. 
 
 https://chat.openai.com/g/g-MIssTuE2b-haas-board-concierge
+
+## Hephaestus' Hammer (HAAS Agent Builder)
+
+This one is not very good needs improvement. Please feel free to make a better one and replace. 
+
+https://chat.openai.com/g/g-L7pVl4WM7-hephaestus-hammer-haas-project

@@ -18,7 +18,8 @@ https://chat.openai.com/g/g-L7pVl4WM7-hephaestus-hammer-haas-project
 
 Similar to the Concierge but a bit faster
 
-https://chat.openai.com/g/g-lIAp9qowx-haas-assistant
+- https://chat.openai.com/g/g-lIAp9qowx-haas-assistant
+- Demo: https://youtu.be/ThKMfD1x7P4?si=FonGpprvf_8GThZX
 
 ## Action Builder
 

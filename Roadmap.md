@@ -1,7 +1,7 @@
 # HAAS Roadmap
 
 ## Milestone 1
-- ???
+- Build an internal GitHub or allow agents to use the GitHub API. MVP is giving an organisation a goal and receiving a decently-crafted repo that achieves the goal.
 
 ## Milestone 2
 - ???

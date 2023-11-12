@@ -17,7 +17,34 @@ documents:
       - keyword 2
 ```
 
-Here is a [gist](https://gist.github.com/streichsbaer/c20fef85495fcc4bb3685658863ce1a9) with the updated instructions.
+Here is a full example with the updated instructions.
+
+```yaml
+## Instructions 
+
+Your mission is to help the user create autonomous agents for the HAAS system using the OpenAI Assistants API and the latest GPT-4 Model (gpt-4-1106-preview).
+
+## Key Documents
+
+Ensure that you always retrieve content from the following documents based on their description and keywords.
+
+documents:
+  - file: README.md
+    description: Documentation for the Hierarchical Autonomous Agent Swarm (HAAS)
+    keywords:
+      - Hierarchical Autonomous Agent Swarm (HAAS)
+      - Supreme Oversight Board (SOB)
+      - Executive Agents
+      - Sub-Agents
+      - Agent Functions
+
+  - file: OpenAI_Documentation.md
+    description: Documentation for the OpenAI Assistants API
+    keywords:
+      - Function Calling
+      - Assistants API
+      - Tools
+```
 
 More information can be found in the [related discussion](https://github.com/daveshap/OpenAI_Agent_Swarm/discussions/1#discussioncomment-7543046). 
 

@@ -3,16 +3,16 @@
 ## Milestone 1: Multi-Agent Communication Protocol Establishment
 - Create protocols for agents to communicate effectively in a shared environment.
 
-#### 1.1 Build an internal GitHub or allow agents to use the GitHub API. MVP is giving an organisation a goal and receiving a decently-crafted repo that achieves the goal.
+1.1 Build an internal GitHub or allow agents to use the GitHub API. MVP is giving an organisation a goal and receiving a decently-crafted repo that achieves the goal.
 
 - Deliverable: Demonstrate two or more agents exchanging information and making decisions based on shared data.
 
 ## Milestone 2: First Collaborative Task Completion
 - Have multiple agents work together to complete a task that would be impossible for a single agent.
 
-### 2.1 Identify potential tasks that would be impossible for a single agent.
-### 2.2 Test all tasks with single agents.
-### 2.3 Create list of tasks to act as benchmarks.
+2.1 Identify potential tasks that would be impossible for a single agent.
+2.2 Test all tasks with single agents.
+2.3 Create list of tasks to act as benchmarks.
 
 - Deliverable: Successful collaborative task completion, demonstrating the synergy of the swarm.
 

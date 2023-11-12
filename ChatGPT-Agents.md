@@ -13,3 +13,9 @@ https://chat.openai.com/g/g-MIssTuE2b-haas-board-concierge
 This one is not very good needs improvement. Please feel free to make a better one and replace. 
 
 https://chat.openai.com/g/g-L7pVl4WM7-hephaestus-hammer-haas-project
+
+## HAAS Assistant
+
+Similar to the Concierge but a bit faster
+
+https://chat.openai.com/g/g-lIAp9qowx-haas-assistant

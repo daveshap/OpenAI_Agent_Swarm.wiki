@@ -24,4 +24,5 @@ https://chat.openai.com/g/g-lIAp9qowx-haas-assistant
 
 This is a GPT that is specifically for building ACTIONS (aka FUNCTIONS or TOOLS) for other GPTs
 
-https://chat.openai.com/g/g-vMf7zXuE7-gpt-action-creator
+- https://chat.openai.com/g/g-vMf7zXuE7-gpt-action-creator
+- Demo: https://www.loom.com/share/793dc7f29200467493e608473f67453f?sid=f8f7bcf8-fef9-442d-90e8-c9e404b846da 

@@ -3,7 +3,7 @@
 ## Milestone 1: Multi-Agent Communication Protocol Establishment
 - Create protocols for agents to communicate effectively in a shared environment.
 
-### 1.1 Build an internal GitHub or allow agents to use the GitHub API. MVP is giving an organisation a goal and receiving a decently-crafted repo that achieves the goal.
+#### 1.1 Build an internal GitHub or allow agents to use the GitHub API. MVP is giving an organisation a goal and receiving a decently-crafted repo that achieves the goal.
 
 - Deliverable: Demonstrate two or more agents exchanging information and making decisions based on shared data.
 

@@ -1,0 +1,7 @@
+achieving more with less, our approach revolves around harnessing the expertise of an agent proficient in crafting tools through Domain Specific Languages (DSLs). The agent takes on the role of a teacher, specializing in directing tasks with precision. Simultaneously, a student emerges as a key player, mastering the art of utilizing annotations to optimize task execution.
+
+In this dynamic paradigm, the teacher's proficiency lies in shaping tasks effectively, guiding the student towards the most efficient strategies. The student, on the other hand, becomes adept at leveraging annotations to enhance and streamline processes. The emphasis on annotations serves as a pivotal element, allowing for a nuanced and refined approach to task execution.
+
+Consider, for instance, the utilization of SymPy for computational reasoning. The teacher, well-versed in DSLs, directs the creation of tools, while the student excels in deploying annotations strategically, unlocking the full potential of SymPy and gaining a significant advantage in computational reasoning.
+
+This symbiotic relationship between teacher and student, emphasizing the strategic use of annotations, propels the collaborative effort towards achieving superior results in tool creation and task execution.
